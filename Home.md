@@ -1,0 +1,1 @@
+bem vindo ao nosso Forum! Mesmo esse servidor estando ainda incompleto e em manutenção para que você possa saber qualquer novidade e etc fique ligado no nosso discord https://discord.gg/yYwbmq9 para ver qualquer novidade no servidor
